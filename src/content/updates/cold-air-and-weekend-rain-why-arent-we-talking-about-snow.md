@@ -1,8 +1,10 @@
 ---
 title: "Cold Air and Weekend Rain: Why Aren't We Talking About Snow?"
-description: "With Christmas approaching and temperatures frequently dipping below freezing, many people across West Tennessee are beginning to wonder when we might see our next opportunity for snow."
+description: "With Christmas approaching and temperatures frequently dipping
+  below freezing, many people across West Tennessee are beginning to wonder when
+  we might see our next opportunity for snow."
 published: "2026-12-09"
-publishedTime: "07:30"
+publishedTime: "06:30"
 category: "Blog post"
 editorFormat: "rich"
 ---
