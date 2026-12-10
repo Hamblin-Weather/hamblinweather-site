@@ -5,9 +5,10 @@ import '../styles/site.css';
 import Icon from '../components/Icon.astro';
 import { station } from '../data/station';
 import { path } from '../lib/paths';
+import type { ArticleImage } from '../lib/article-thumbnail';
 
-interface Props { title: string; description?: string; section?: string }
-const { title, description = 'Local forecasts, radar, and official weather alerts for 14 West Tennessee counties.', section } = Astro.props;
+interface Props { title: string; description?: string; section?: string; image?: ArticleImage; canonicalPath?: string; type?: 'website' | 'article' }
+const { title, description = 'Local forecasts, radar, and official weather alerts for 14 West Tennessee counties.', section, image, canonicalPath, type = 'website' } = Astro.props;
 const active = section ?? (title === 'Home' ? '' : undefined);
 const nav = [
   ['Home', ''], ['Forecasts', 'forecast/'], ['Radar & Satellite', 'radar/'],
@@ -22,7 +23,11 @@ const socialLinks = [
 ];
 const logo = path('brand/hamblin-weather.png');
 const pageTitle = title === 'Home' ? 'Hamblin Weather | West Tennessee' : title + ' | Hamblin Weather';
-const socialImage = new URL(path('brand/hamblin-weather-social.png'), Astro.site ?? Astro.url);
+const website = Astro.site ?? new URL('https://hamblinweather.com/');
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, website);
+canonical.protocol = 'https:';
+const socialImage = new URL(image?.src ?? path('brand/hamblin-weather-social.png'), canonical);
+const imageAlt = image?.alt ?? 'Hamblin Weather wordmark on white';
 ---
 <!doctype html>
 <html lang="en">
@@ -32,11 +37,17 @@ const socialImage = new URL(path('brand/hamblin-weather-social.png'), Astro.site
     <meta name="description" content={description}/>
     <meta name="theme-color" content="#101c42"/>
     <link rel="icon" type="image/png" href={path('brand/favicon.png')}/>
-    <meta property="og:title" content={pageTitle}/>
+    <link rel="canonical" href={canonical.href}/>
+    <meta property="og:title" content={type === 'article' ? title : pageTitle}/>
     <meta property="og:description" content={description}/>
-    <meta property="og:type" content="website"/>
+    <meta property="og:type" content={type}/>
+    <meta property="og:url" content={canonical.href}/>
+    <meta property="og:site_name" content="Hamblin Weather"/>
     <meta property="og:image" content={socialImage.href}/>
-    <meta property="og:image:alt" content="Hamblin Weather wordmark on white"/>
+    <meta property="og:image:secure_url" content={socialImage.href}/>
+    <meta property="og:image:alt" content={imageAlt}/>
+    {image?.width && <meta property="og:image:width" content={String(image.width)}/>}
+    {image?.height && <meta property="og:image:height" content={String(image.height)}/>}
     <title>{pageTitle}</title>
   </head>
   <body>
