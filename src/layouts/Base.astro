@@ -11,7 +11,7 @@ interface Props { title: string; description?: string; section?: string; image?:
 const { title, description = 'Local forecasts, radar, and official weather alerts for 14 West Tennessee counties.', section, image, canonicalPath, type = 'website' } = Astro.props;
 const active = section ?? (title === 'Home' ? '' : undefined);
 const nav = [
-  ['Home', ''], ['Forecasts', 'forecast/'], ['Radar & Satellite', 'radar/'],
+  ['Home', ''], ['Forecasts', 'forecast/'], ['Hamblin’s Forecast Papers', 'forecast-papers/'], ['Radar & Satellite', 'radar/'],
   ['Newsletter', 'newsletter/'],
   ['Blog', 'blog/'], ['About', 'about/'],
 ];
@@ -63,7 +63,7 @@ const imageAlt = image?.alt ?? 'Hamblin Weather wordmark on white';
         </nav>
       </div>
       <noscript><style>
-        @media (max-width: 1020px) {
+        @media (max-width: 1200px) {
           .menu-toggle { display: none; }
           #main-nav { display: flex; }
         }

@@ -76,3 +76,12 @@ Screenshots captured from the preview are in [docs/preview](docs/preview).
 
 For a repository site such as `username.github.io/repository/`, set `$env:SITE_BASE = '/repository'` and `$env:SITE_URL = 'https://username.github.io'` before building. The site URL gives the social preview image an absolute address. For a root site or custom domain, leave the base at `/`. Run `npm.cmd run build`, then publish the contents of `dist` as the GitHub Pages artifact. A test build verified prefixed asset URLs and a nested county route. The [Astro Pages guide](https://docs.astro.build/en/guides/deploy/github/) covers the GitHub Actions setup. To return to a root-path build in the same terminal, run `Remove-Item Env:SITE_BASE` before building again.
 
+
+## Forecast Papers
+
+Open the local editor and select **Forecast Papers**. A new paper starts with the Central date, weekday, and prepared time filled in. The prepared time stays fixed when you save, reload, or reopen that paper. **New Paper** starts a fresh one. Sunrise and sunset are calculated for the selected West Tennessee town and forecast date; the default is Jackson in Madison County.
+
+Enter seven daily highs and lows, choose from your existing weather icons, and optionally describe each day's sky. The hourly section includes every hour from **8 AM through 8 AM the next day**, inclusive, with temperatures, conditions, and wind. A normal day has 25 entries. The clock-change weekends have 24 or 26 entries, labeled CST/CDT. Add your forecast notes underneath.
+
+**Save Draft** keeps a private paper in `.weather-update-drafts/forecast-papers`. Browser-tab recovery also keeps in-progress edits through a reload. **Preview Paper** shows the finished layout; **Print / Save PDF** prepares a landscape paper. **Publish Paper** uses the shared GitHub connection to publish JSON under `src/content/forecast-papers`. Each published paper has its own permanent address, and the Forecast Papers tab shows the most recent forecast date with links to older papers. Blank weather fields display a dash. No weather values are invented or filled from an automatic forecast. If publishing fails, the local paper is retained; publish again to retry the same address.
+

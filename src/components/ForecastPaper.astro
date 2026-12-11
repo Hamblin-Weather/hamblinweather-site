@@ -1,0 +1,8 @@
+---
+import { renderForecastPaper, type ForecastPaperData } from '../lib/forecast-paper';
+import { path } from '../lib/paths';
+import '../styles/forecast-paper.css';
+interface Props { paper: ForecastPaperData }
+const { paper } = Astro.props;
+---
+<Fragment set:html={renderForecastPaper(paper, { logoUrl: path('brand/hamblin-weather.png'), iconBase: path('brand/extended/icons/') })}/>

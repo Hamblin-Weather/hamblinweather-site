@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 import { updateCategories } from './data/update-categories';
+import { forecastPaperSchema } from './lib/forecast-paper';
 
 const updates = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/updates' }),
@@ -24,5 +25,10 @@ const updates = defineCollection({
   }),
 });
 
-export const collections = { updates };
+const forecastPapers = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/forecast-papers' }),
+  schema: forecastPaperSchema,
+});
+
+export const collections = { updates, forecastPapers };
 
