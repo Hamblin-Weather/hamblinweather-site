@@ -11,7 +11,7 @@ interface Props { title: string; description?: string; section?: string; image?:
 const { title, description = 'Local forecasts, radar, and official weather alerts for 14 West Tennessee counties.', section, image, canonicalPath, type = 'website' } = Astro.props;
 const active = section ?? (title === 'Home' ? '' : undefined);
 const nav = [
-  ['Home', ''], ['Forecasts', 'forecast/'], ['Hamblin’s Forecast Papers', 'forecast-papers/'], ['Radar & Satellite', 'radar/'],
+  ['Home', ''], ['Forecast Graphics', 'forecast/'], ['Hamblin’s Forecast Papers', 'forecast-papers/'], ['Radar & Satellite', 'radar/'],
   ['Newsletter', 'newsletter/'],
   ['Blog', 'blog/'], ['About', 'about/'],
 ];
