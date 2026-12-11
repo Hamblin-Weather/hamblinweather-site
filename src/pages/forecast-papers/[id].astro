@@ -13,7 +13,7 @@ const { paper } = Astro.props;
 <Base title={'Forecast Paper · ' + paperTitle(paper.date)} section="forecast-papers/" description={'Noah Hamblin’s forecast paper for ' + paper.area + ', ' + paperTitle(paper.date) + '. Hourly temperatures, daily highs and lows, and forecast notes.'}>
   <div class="shell section">
     <header class="page-heading"><h1>Hamblin’s Forecast Papers</h1></header>
-    <div class="paper-page-actions"><a class="text-link" href={path('forecast-papers/')}>← All Forecast Papers</a><button class="button secondary" type="button" data-print-paper>Print / Save PDF</button></div>
+    <div class="paper-page-actions"><a class="text-link" href={path('forecast-papers/') + '#past-forecast-papers'}>← All Forecast Papers</a><button class="button secondary" type="button" data-print-paper>Print / Save PDF</button></div>
     <ForecastPaper paper={paper}/>
   </div>
 </Base>
