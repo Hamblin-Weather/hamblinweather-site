@@ -78,16 +78,6 @@ dialog::backdrop { background: #17234599; }
 .editor-tabs { display: flex; gap: 6px; margin: 24px 0; border-bottom: 1px solid #cbd6ef; padding-bottom: 8px; }
 .editor-tabs [role="tab"] { padding: 11px 20px; border-color: transparent; background: transparent; color: #425679; }
 .editor-tabs [aria-selected="true"] { background: #14244e; color: #fff; box-shadow: inset 0 -3px #427dff; }
-.options-form { max-width: 900px; }
-.options-form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
-.options-form legend { font-size: 24px; font-weight: 750; margin-bottom: 10px; }
-.option-choice { display: flex; align-items: flex-start; gap: 13px; padding: 18px; margin: 14px 0 0; border: 1px solid #cbd7ed; border-radius: 10px; cursor: pointer; }
-.option-choice:has(input:checked) { background: #edf3ff; border-color: #3558dd; box-shadow: inset 3px 0 #3558dd; }
-.option-choice input { width: 18px; height: 18px; flex-shrink: 0; margin: 3px 0 0; accent-color: #1833de; }
-.option-choice strong { display: block; margin-bottom: 5px; font-size: 16px; }
-.option-choice span span { display: block; font-size: 13px; font-weight: 400; line-height: 1.6; color: #465777; }
-.options-help { margin-top: 12px; }
-.editor-tabs { flex-wrap: wrap; }
 .papers-intro { display: flex; justify-content: space-between; gap: 16px; align-items: center; margin: 26px 0 18px; }
 .papers-intro h2 { font-size: clamp(23px, 3vw, 32px); letter-spacing: -.035em; margin: 4px 0; }
 .papers-intro button { flex-shrink: 0; }
@@ -124,4 +114,3 @@ dialog::backdrop { background: #17234599; }
 @media (max-width: 1050px) { .papers-days-edit { grid-template-columns: repeat(4, minmax(0, 1fr)); } .papers-hours-edit { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .papers-meta-fields { grid-template-columns: 1fr; } .papers-auto { grid-template-columns: repeat(2, minmax(0, 1fr)); } .papers-days-edit { grid-template-columns: repeat(2, minmax(0, 1fr)); } .papers-intro { align-items: flex-start; flex-direction: column; } .papers-section-title { display: block; } .papers-section-title .muted { display: block; margin-top: 4px; } .papers-hour-row, .papers-hour-labels { grid-template-columns: 53px 55px minmax(0, 1fr) minmax(0, 1fr); gap: 5px; } .editor-tabs [role="tab"] { padding: 10px 15px; } }
 @media print { body.printing-paper main > :not(#papers-panel), body.printing-paper #papers-panel > :not(#papers-preview), body.printing-paper .papers-preview-title { display: none !important; } body.printing-paper main { max-width: none; padding: 0; } body.printing-paper #papers-preview { margin: 0; } }
-@media (max-width: 600px) { .editor-tabs { flex-wrap: nowrap; } .editor-tabs [role="tab"] { flex: 1; padding: 10px 8px; min-height: 44px; font-size: 13px; white-space: nowrap; } }

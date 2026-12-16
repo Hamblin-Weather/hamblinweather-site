@@ -6,7 +6,6 @@ import Icon from '../components/Icon.astro';
 import { station } from '../data/station';
 import { path } from '../lib/paths';
 import type { ArticleImage } from '../lib/article-thumbnail';
-import siteOptions from '../data/site-options.json';
 
 interface Props { title: string; description?: string; section?: string; image?: ArticleImage; canonicalPath?: string; type?: 'website' | 'article' }
 const { title, description = 'Local forecasts, radar, and official weather alerts for 14 West Tennessee counties.', section, image, canonicalPath, type = 'website' } = Astro.props;
@@ -101,7 +100,7 @@ const imageAlt = image?.alt ?? 'Hamblin Weather wordmark on white';
             </li>)}
           </ul>
         </nav>
-        <div class="footer-small"><span>Hamblin Weather · West Tennessee</span><span>Weather data from the National Weather Service. Station times are Central. {siteOptions.radarDisplay === 'precipitation-type' && <>Rain/snow radar by <a href="https://www.rainviewer.com/" target="_blank" rel="noopener noreferrer">RainViewer</a>.</>}</span></div>
+        <div class="footer-small"><span>Hamblin Weather · West Tennessee</span><span>Weather data from the National Weather Service. Station times are Central.</span></div>
       </div>
     </footer>
     <script>

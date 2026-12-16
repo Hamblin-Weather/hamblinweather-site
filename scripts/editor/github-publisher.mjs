@@ -179,20 +179,19 @@ export function createGitHubPublisher(root, request = requestGitHub) {
     if (!config) return { status: 'local' };
     if (!/^[a-z\d]+(?:-[a-z\d]+)*$/.test(slug)) throw publishingError('Invalid post address.', 400);
     const history = await state();
-    const key = config.repository.toLowerCase() + ':' + config.branch + ':' + (kind === 'post' ? '' : kind + ':') + slug;
+    const key = config.repository.toLowerCase() + ':' + config.branch + ':' + (kind === 'paper' ? 'paper:' : '') + slug;
     const baseline = history[key] ?? { sha: blobSha(previousContent ?? content), known: false };
     history[key] = baseline;
     // Save the expected remote version before a request so a failed upload can
     // be retried after local edits without overwriting a newer GitHub copy.
     await atomicWrite(stateFile, JSON.stringify(history));
-    const file = kind === 'options' ? 'src/data/site-options.json' : 'src/content/' + (kind === 'paper' ? 'forecast-papers/' + slug + '.json' : 'updates/' + slug + '.md');
-    const endpoint = '/repos/' + config.repository + '/contents/' + file;
+    const endpoint = '/repos/' + config.repository + '/contents/src/content/' + (kind === 'paper' ? 'forecast-papers/' + slug + '.json' : 'updates/' + slug + '.md');
     const response = await request(endpoint + '?ref=' + encodeURIComponent(config.branch), config.token);
     const remote = response.status === 404 ? undefined : checkResponse(response);
     const currentSha = blobSha(content);
     const unchanged = remote?.sha === currentSha;
     if (!unchanged && ((remote && remote.sha !== baseline.sha) || (!remote && baseline.known))) {
-      throw publishingError((kind === 'options' ? 'These site options changed or were deleted' : 'This post changed or was deleted') + ' on GitHub. Your local version is saved. Review the GitHub copy before publishing again.', 409);
+      throw publishingError('This post changed or was deleted on GitHub. Your local version is saved. Review the GitHub copy before publishing again.', 409);
     }
     // Upload attachments before committing a post that links to them. Each
     // filename identifies its bytes, so a retry can reuse completed uploads.
@@ -247,21 +246,6 @@ export function createGitHubPublisher(root, request = requestGitHub) {
     };
   }
 
-  async function readSiteOptions() {
-    const config = await configuration();
-    if (!config) return undefined;
-    const endpoint = '/repos/' + config.repository + '/contents/src/data/site-options.json?ref=' + encodeURIComponent(config.branch);
-    const response = await request(endpoint, config.token);
-    if (response.status === 404) return undefined;
-    const data = checkResponse(response);
-    if (data.encoding !== 'base64' || typeof data.content !== 'string' || data.size > 10_000) throw publishingError('The website options could not be read.', 409);
-    const raw = Buffer.from(data.content, 'base64').toString('utf8');
-    const history = await state();
-    history[config.repository.toLowerCase() + ':' + config.branch + ':options:site-options'] = { sha: data.sha, known: true };
-    await atomicWrite(stateFile, JSON.stringify(history));
-    return raw;
-  }
-  return { settings, connect, disconnect, publish, remove, readSiteOptions,
-    publishPaper: (id, content, previousContent) => publish(id, content, previousContent, [], 'paper'),
-    publishSiteOptions: (content, previousContent) => publish('site-options', content, previousContent, [], 'options') };
+  return { settings, connect, disconnect, publish, remove,
+    publishPaper: (id, content, previousContent) => publish(id, content, previousContent, [], 'paper') };
 }

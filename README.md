@@ -85,12 +85,3 @@ Enter seven daily highs and lows, choose from your existing weather icons, and o
 
 **Save Draft** keeps a private paper in `.weather-update-drafts/forecast-papers`. Browser-tab recovery also keeps in-progress edits through a reload. **Preview Paper** shows the finished layout; **Print / Save PDF** prepares a landscape paper. **Publish Paper** uses the shared GitHub connection to publish JSON under `src/content/forecast-papers`. Each published paper has its own permanent address, and the Forecast Papers tab shows the most recent forecast date with links to older papers. Blank weather fields display a dash. No weather values are invented or filled from an automatic forecast. If publishing fails, the local paper is retained; publish again to retry the same address.
 
-
-## Radar Display Options
-
-Open **Options** in the local editor. **Radar With Rain / Snow** uses observed RainViewer radar returns with its separate snow colors and intensity shading. It applies to the homepage preview and Map Room. It does not identify sleet or freezing rain. Times are the provider's frame-generation times. RainViewer attribution links appear in the Map Room and footer. Satellite imagery and county boundaries retain their existing map view.
-
-Choose **Reflectivity** to restore the original NOAA/NWS radar. **Save and Publish Options** sends `src/data/site-options.json` through the existing GitHub connection. The choice stays in effect for all visitors until changed. New editor installations read the current GitHub setting before editing it. If publishing fails, the local choice is retained and the button retries it; newer remote edits are protected. Without a GitHub connection, choices save locally. Run `node scripts/test-radar-options.mjs` after a build to check rain/snow rendering, frame playback, unavailable and stale data, switching back to reflectivity, saved choices, and the Options tab at desktop and 390 px.
-
-Provider references: https://www.rainviewer.com/api/weather-maps-api.html and https://www.rainviewer.com/api/color-schemes.html .
-
