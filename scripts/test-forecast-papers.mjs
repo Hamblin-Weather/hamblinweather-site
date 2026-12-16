@@ -176,7 +176,7 @@ try {
   const navLink = page.locator('#main-nav').getByRole('link', { name: 'Hamblin’s Forecast Papers', exact: true });
   assert.equal(await navLink.isVisible(), true);
   await navLink.click();
-  await page.getByRole('link', { name: 'Open This Forecast Paper', exact: false }).click();
+  await page.locator(`a[href="/forecast-papers/${testEntry.id}/"]`).first().click();
   assert.match(page.url(), new RegExp('/forecast-papers/' + testEntry.id + '/$'));
   console.log('Forecast papers passed: 25 hours, DST, automatic header, immutable prepared time, saved drafts, publish retry, conflict protection, shared tabs, initial HTML, desktop, 390 px, and print layout.');
   console.log('Preview screenshots: ' + shots);

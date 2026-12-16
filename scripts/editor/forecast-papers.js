@@ -1,3 +1,4 @@
+import { onEditorTab } from './editor-tabs.js';
 const get = (id) => document.getElementById(id);
 const form = get('paper-form');
 const message = get('paper-message');
@@ -214,24 +215,7 @@ get('paper-print').addEventListener('click', async () => {
   } catch (error) { note(error.message, true); }
   finally { document.body.classList.remove('printing-paper'); }
 });
-const tabs = [get('blog-tab'), get('papers-tab')];
-async function selectTab(tab) {
-  for (const item of tabs) {
-    const selected = item === tab;
-    item.setAttribute('aria-selected', String(selected)); item.tabIndex = selected ? 0 : -1;
-    get(item.getAttribute('aria-controls')).hidden = !selected;
-  }
-  history.replaceState(null, '', tab === tabs[1] ? '#forecast-papers' : location.pathname);
-  if (tab === tabs[1]) {
-    if (!initialized) initialized = initialize();
-    try { await initialized; } catch (error) { initialized = undefined; note(error.message, true); }
-  }
-}
-tabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectTab(tab));
-  tab.addEventListener('keydown', (event) => {
-    const next = { ArrowRight: tabs[(index + 1) % 2], ArrowLeft: tabs[(index + 1) % 2], Home: tabs[0], End: tabs[1] }[event.key];
-    if (next) { event.preventDefault(); next.focus(); selectTab(next); }
-  });
+onEditorTab('papers-panel', async () => {
+  if (!initialized) initialized = initialize();
+  try { await initialized; } catch (error) { initialized = undefined; note(error.message, true); }
 });
-if (location.hash === '#forecast-papers') selectTab(tabs[1]);

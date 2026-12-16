@@ -42,7 +42,7 @@ const shape = (rings: number[][][]) => rings.map((ring) =>
 </a>
 
 <script>
-  import { getRadarFrames, radarImageUrl } from '../lib/radar';
+  import { getRadarFrames, radarImageSource } from '../lib/radar';
   import { radarPreviewView, type Bounds } from '../lib/radar-preview-view';
   import { getSatelliteTime, satelliteImageUrl } from '../lib/satellite';
 
@@ -87,7 +87,7 @@ const shape = (rings: number[][][]) => rings.map((ring) =>
         status: card.querySelector<HTMLElement>('[data-layer-status="radar"]')!,
         async url(view: ReturnType<typeof radarPreviewView>) {
           const frame = await radarFrame;
-          return frame === undefined ? undefined : radarImageUrl(view, frame);
+          return frame === undefined ? undefined : radarImageSource(view, frame);
         },
       },
     ];

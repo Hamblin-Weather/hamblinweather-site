@@ -11,6 +11,7 @@ import { hasBodyContent, renderedBody, richBody, videoEmbed } from './post-conte
 import { createPaperStore } from './forecast-papers.mjs';
 import { paperHeader, paperIcons, renderForecastPaper } from '../../src/lib/forecast-paper.ts';
 import counties from '../../src/data/counties.json' with { type: 'json' };
+import { createSiteOptionsStore } from './site-options.mjs';
 
 const host = '127.0.0.1';
 const root = await realpath(fileURLToPath(new URL('../../', import.meta.url)));
@@ -25,6 +26,8 @@ const staticFiles = new Map([
   ['/rich-editor.js', ['rich-editor.js', 'text/javascript; charset=utf-8']],
   ['/editor.css', ['editor.css', 'text/css; charset=utf-8']],
   ['/forecast-papers.js', ['forecast-papers.js', 'text/javascript; charset=utf-8']],
+  ['/editor-tabs.js', ['editor-tabs.js', 'text/javascript; charset=utf-8']],
+  ['/site-options.js', ['site-options.js', 'text/javascript; charset=utf-8']],
   ['/forecast-paper.css', ['../../src/styles/forecast-paper.css', 'text/css; charset=utf-8']],
   ['/paper-logo', ['../../public/brand/hamblin-weather.png', 'image/png']],
   ['/logo-preview', ['../../public/brand/hamblin-weather-social.png', 'image/png']],
@@ -285,9 +288,10 @@ async function readJson(request) {
   catch { throw httpError(400, 'Invalid update data.'); }
 }
 
-export async function startEditor(port = 4331, { publisher = createGitHubPublisher(root) } = {}) {
+export async function startEditor(port = 4331, { publisher = createGitHubPublisher(root), optionsStore = createSiteOptionsStore(root, publisher) } = {}) {
   const media = createMediaStore(root);
   const papers = createPaperStore(root);
+  const siteOptions = optionsStore;
   let postChanges = Promise.resolve();
   function changePost(action) {
     const change = postChanges.then(action);
@@ -332,6 +336,7 @@ export async function startEditor(port = 4331, { publisher = createGitHubPublish
           return response.writeHead(200, { 'Content-Type': asset[1] }).end(body);
         }
         if (url.pathname === '/categories') return json(200, updateCategories);
+        if (url.pathname === '/site-options') return json(200, await changePost(() => siteOptions.load()));
         if (url.pathname === '/paper-config') return json(200, { counties: counties.map(({ slug, name, place }) => ({ slug, name, place })), icons: paperIcons });
         if (url.pathname === '/forecast-papers') return json(200, await papers.list());
         if (paperId) return json(200, await papers.load(paperId));
@@ -342,6 +347,10 @@ export async function startEditor(port = 4331, { publisher = createGitHubPublish
         if (url.pathname.startsWith('/drafts/')) return json(200, await loadDraft(url.pathname.slice(8)));
       } else if (['POST', 'PUT', 'DELETE'].includes(request.method)) {
         if (request.headers.origin !== origin) throw httpError(403, 'Write requests must come from the local editor.');
+        if (url.pathname === '/site-options' && request.method === 'PUT') {
+          const input = await readJson(request);
+          return json(200, await changePost(() => siteOptions.save(input)));
+        }
         if (url.pathname === '/forecast-papers/new' && request.method === 'POST') return json(201, await changePost(() => papers.create()));
         if (url.pathname === '/forecast-papers/header' && request.method === 'POST') {
           const input = await readJson(request);

@@ -5,7 +5,8 @@ import coverage from '../data/coverage.geo.json';
 import { findCounty } from './counties';
 import { activeAlert, alertUrl, centralTime, getAlerts, getJson, type LocalAlert } from './weather';
 import { element } from './dom';
-import { getRadarFrames, radarImageUrl, type RadarFrame } from './radar';
+import { getRadarDisplay, getRadarFrames, radarImageSource, radarDescription, type RadarFrame } from './radar';
+import type { RadarDisplay } from './site-options';
 import { getSatelliteTime, satelliteImageUrl } from './satellite';
 
 const outlook = 'https://mapservices.weather.noaa.gov/vector/rest/services/outlooks/SPC_wx_outlks/MapServer/1/query';
@@ -62,6 +63,7 @@ let imageTimeout: number | undefined;
 let playing = false;
 let image: L.ImageOverlay | undefined;
 let displayedRadarTime: number | undefined;
+let radarDisplay: RadarDisplay = 'precipitation-type';
 let pending: L.ImageOverlay | undefined;
 let imageRevision = 0;
 let vectors: L.Layer | undefined;
@@ -117,7 +119,7 @@ function hasNoRadarEchoes(image: HTMLImageElement) {
   }
 }
 
-function drawImage() {
+async function drawImage() {
   if (mode !== 'radar' && mode !== 'satellite') return;
   if (mode === 'radar' && !frames.length || mode === 'satellite' && !satelliteTime) return;
   const revision = ++imageRevision;
@@ -127,29 +129,27 @@ function drawImage() {
   const { bounds, box, width, height } = bbox();
   const isRadar = mode === 'radar';
   const view = { box, width, height };
-  const url = isRadar ? radarImageUrl(view, frames[frame]) : satelliteImageUrl(view, satelliteTime);
   const frameTime = isRadar ? frames[frame].time : satelliteTime;
-  const candidate = L.imageOverlay(url, bounds, { pane: 'weather-image', opacity: 0, alt: '', crossOrigin: isRadar });
-  pending = candidate;
+  let candidate: L.ImageOverlay | undefined;
   const done = (loaded: boolean) => {
     if (revision !== imageRevision) return;
     imageRevision++;
     window.clearTimeout(imageTimeout);
     pending = undefined;
-    if (loaded) {
+    if (loaded && candidate) {
       image?.remove();
       image = candidate.setOpacity(isRadar ? 0.87 : 0.68);
       if (isRadar) {
         displayedRadarTime = Number(frameTime);
         output.textContent = centralTime(displayedRadarTime);
         setRadarNotice(hasNoRadarEchoes(candidate.getElement()!) ? 'No radar echoes in this view' : '');
-        status.textContent = 'NOAA/NWS base reflectivity · ' + frames.length + ' available frames';
+        status.textContent = radarDescription(radarDisplay) + ' · ' + frames.length + ' available frames';
         if (playing) timer = window.setTimeout(advance, frame === frames.length - 1 ? 1450 : 700);
       } else {
         status.textContent = 'NOAA nowCOAST · GOES longwave infrared · ' + centralTime(frameTime);
       }
     } else {
-      candidate.remove();
+      candidate?.remove();
       stop();
       if (image) {
         if (isRadar) setRadarNotice('Showing the last loaded radar frame');
@@ -170,14 +170,25 @@ function drawImage() {
       }
     }
   };
-  candidate.once('load', () => done(true));
-  candidate.once('error', () => done(false));
   imageTimeout = window.setTimeout(() => done(false), 12_000);
-  candidate.addTo(map);
+  try {
+    const url = isRadar ? await radarImageSource(view, frames[frame]) : satelliteImageUrl(view, satelliteTime);
+    if (revision !== imageRevision) return;
+    candidate = L.imageOverlay(url, bounds, { pane: 'weather-image', opacity: 0, alt: '', crossOrigin: isRadar });
+    pending = candidate;
+    candidate.once('load', () => done(true));
+    candidate.once('error', () => done(false));
+    candidate.addTo(map);
+  } catch { done(false); }
 }
 
 async function loadRadar(signal: AbortSignal, refreshing = false) {
-  const available = await getRadarFrames(signal);
+  radarDisplay = await getRadarDisplay();
+  if (signal.aborted || mode !== 'radar') return;
+  document.querySelector<HTMLElement>('#reflectivity-legend')!.hidden = radarDisplay !== 'reflectivity';
+  document.querySelector<HTMLElement>('#precipitation-legend')!.hidden = radarDisplay !== 'precipitation-type';
+  if (radarDisplay === 'precipitation-type') [official.textContent, official.href] = ['RainViewer radar source ↗', 'https://www.rainviewer.com/'];
+  const available = await getRadarFrames(signal, radarDisplay);
   if (signal.aborted || refreshing && playing) return;
   frames = available;
   frame = frames.length - 1;
@@ -185,7 +196,7 @@ async function loadRadar(signal: AbortSignal, refreshing = false) {
   slider.value = String(frame);
   slider.disabled = frames.length < 2;
   play.disabled = frames.length < 2;
-  drawImage();
+  await drawImage();
 }
 
 async function loadSatellite(signal: AbortSignal) {

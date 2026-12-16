@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="/forecast-paper.css">
   <script src="/editor.js" type="module"></script>
   <script src="/forecast-papers.js" type="module"></script>
+  <script src="/site-options.js" type="module"></script>
 </head>
 <body>
   <main>
@@ -37,6 +38,7 @@
     <div class="editor-tabs" role="tablist" aria-label="Editor sections">
       <button id="blog-tab" type="button" role="tab" aria-selected="true" aria-controls="blog-panel">Blog Posts</button>
       <button id="papers-tab" type="button" role="tab" aria-selected="false" aria-controls="papers-panel" tabindex="-1">Forecast Papers</button>
+      <button id="options-tab" type="button" role="tab" aria-selected="false" aria-controls="options-panel" tabindex="-1">Options</button>
     </div>
     <section id="blog-panel" role="tabpanel" aria-labelledby="blog-tab">
     <div class="drafts">
@@ -149,6 +151,20 @@
         <p id="paper-save-state" class="muted" role="status"></p>
       </form>
       <section id="papers-preview" hidden aria-labelledby="paper-preview-heading"><div class="papers-preview-title"><h2 id="paper-preview-heading">Paper Preview</h2><button id="paper-print" type="button">Print / Save PDF</button></div><div id="paper-preview-content"></div></section>
+    </section>
+    <section id="options-panel" role="tabpanel" aria-labelledby="options-tab" hidden>
+      <div class="papers-intro"><div><p class="eyebrow">Website Settings</p><h2>Options</h2><p class="muted">Choose the radar display for everyone visiting Hamblin Weather.</p></div></div>
+      <form id="site-options-form" class="panel options-form">
+        <fieldset>
+          <legend>Radar Display</legend>
+          <p class="muted">Applies to the Map Room and the homepage radar preview. Your selection stays in effect until you change it.</p>
+          <label class="option-choice"><input type="radio" name="radar-display" value="precipitation-type" required><span><strong>Radar With Rain / Snow</strong><span>Observed radar reflectivity with intensity shading and separate snow colors from RainViewer. Sleet and freezing rain are not identified.</span></span></label>
+          <label class="option-choice"><input type="radio" name="radar-display" value="reflectivity" required><span><strong>Reflectivity</strong><span>The original NOAA/NWS radar colors showing the strength of the returns.</span></span></label>
+        </fieldset>
+        <div class="actions"><button type="submit" id="options-save" class="primary" disabled>Save and Publish Options</button><button type="button" id="options-reload">Reload Saved Options</button></div>
+        <p class="muted options-help">Publishing uses the GitHub connection above. The new setting appears after the website build finishes.</p>
+        <p id="options-message" class="message" role="status" aria-live="polite"></p>
+      </form>
     </section>
   </main>
   <dialog id="confirm" aria-labelledby="confirm-title">
