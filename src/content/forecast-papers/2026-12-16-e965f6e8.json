@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-16-e965f6e8",
+  "date": "2026-12-16",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-16T11:21:24.892Z",
+  "updatedAt": "2026-12-16T11:46:21.586Z",
+  "sunrise": "2026-12-16T12:58:11.131Z",
+  "sunset": "2026-12-16T22:43:44.563Z",
+  "daily": [
+    {
+      "date": "2026-12-16",
+      "high": 54,
+      "low": 40,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-17",
+      "high": 49,
+      "low": 29,
+      "icon": "rain",
+      "sky": "Light and scattered showers are expected in the early morning."
+    },
+    {
+      "date": "2026-12-18",
+      "high": 47,
+      "low": 26,
+      "icon": "partly_cloudy",
+      "sky": "Few clouds remain though the day"
+    },
+    {
+      "date": "2026-12-19",
+      "high": 50,
+      "low": 33,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy, few breaks of sunny skies"
+    },
+    {
+      "date": "2026-12-20",
+      "high": 57,
+      "low": 37,
+      "icon": "sunny",
+      "sky": "Mostly Sunny"
+    },
+    {
+      "date": "2026-12-21",
+      "high": 62,
+      "low": 51,
+      "icon": "sunny",
+      "sky": "Mostly Sunny"
+    },
+    {
+      "date": "2026-12-22",
+      "high": 66,
+      "low": 57,
+      "icon": "rain",
+      "sky": "P.M. Scattered Showers are possible. A nice cooldown comes after"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-16T14:00:00.000Z",
+      "temperature": 29,
+      "condition": "Clear Skies",
+      "wind": "SE 5mph"
+    },
+    {
+      "time": "2026-12-16T15:00:00.000Z",
+      "temperature": 35,
+      "condition": "Clear Skies",
+      "wind": "SE 5mph"
+    },
+    {
+      "time": "2026-12-16T16:00:00.000Z",
+      "temperature": 40,
+      "condition": "Clear Skies",
+      "wind": "SE 5mph"
+    },
+    {
+      "time": "2026-12-16T17:00:00.000Z",
+      "temperature": 45,
+      "condition": "Clear Skies",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-16T18:00:00.000Z",
+      "temperature": 49,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-16T19:00:00.000Z",
+      "temperature": 51,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-16T20:00:00.000Z",
+      "temperature": 53,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-16T21:00:00.000Z",
+      "temperature": 54,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-16T22:00:00.000Z",
+      "temperature": 51,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-16T23:00:00.000Z",
+      "temperature": 47,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-17T00:00:00.000Z",
+      "temperature": 43,
+      "condition": "Clear Skies",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-17T01:00:00.000Z",
+      "temperature": 41,
+      "condition": "Clear Skies",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-17T02:00:00.000Z",
+      "temperature": 41,
+      "condition": "Clear Skies",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-17T03:00:00.000Z",
+      "temperature": 40,
+      "condition": "Clear Skies",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-17T04:00:00.000Z",
+      "temperature": 40,
+      "condition": "Mostly Cloudy",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-17T05:00:00.000Z",
+      "temperature": 40,
+      "condition": "Mostly Cloudy",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-17T06:00:00.000Z",
+      "temperature": 40,
+      "condition": "Mostly Cloudy",
+      "wind": "S 10mph"
+    },
+    {
+      "time": "2026-12-17T07:00:00.000Z",
+      "temperature": 41,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T08:00:00.000Z",
+      "temperature": 41,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T09:00:00.000Z",
+      "temperature": 42,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T10:00:00.000Z",
+      "temperature": 41,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T11:00:00.000Z",
+      "temperature": 41,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T12:00:00.000Z",
+      "temperature": 41,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T13:00:00.000Z",
+      "temperature": 40,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "S 15mph"
+    },
+    {
+      "time": "2026-12-17T14:00:00.000Z",
+      "temperature": 41,
+      "condition": "Scattered Showers Are Possible in the Northern Counties",
+      "wind": "SW 15mph"
+    }
+  ],
+  "notes": "A weak warm front moves through the region this afternoon, bringing slightly warmer temperatures to the region. However, this is short lived, because a cold front will be moving through tomorrow morning that will bring rain and cooler temperatures to the region. None of these rain showers appear on the models to be severe, and I don't believe they will be either.\n\nLooking ahead, next week will start on the warmer side, once this cold front moves through a High Pressure system sets up right on top of us, bringing our temperatures into the unseasonably warm 60s.\nAnother Cold front moves through on Wednesday of next week that will drop our temperatures down into the 30s for Christmas! More rain is expected with this, but as of right now it appears to be out of here by Christmas Morning.\n"
+}
