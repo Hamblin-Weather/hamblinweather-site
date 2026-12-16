@@ -142,7 +142,7 @@ function drawImage() {
       if (isRadar) {
         displayedRadarTime = Number(frameTime);
         output.textContent = centralTime(displayedRadarTime);
-        setRadarNotice(hasNoRadarEchoes(candidate.getElement()!) ? 'No radar echoes in this view' : '');
+        setRadarNotice(hasNoRadarEchoes(candidate.getElement()!) ? 'No precipitation found in this area' : '');
         status.textContent = 'NOAA/NWS base reflectivity · ' + frames.length + ' available frames';
         if (playing) timer = window.setTimeout(advance, frame === frames.length - 1 ? 1450 : 700);
       } else {
