@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-17-d4b56713",
+  "date": "2026-12-17",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-17T12:06:23.671Z",
+  "updatedAt": "2026-12-17T12:29:08.949Z",
+  "sunrise": "2026-12-17T12:58:48.367Z",
+  "sunset": "2026-12-17T22:44:06.605Z",
+  "daily": [
+    {
+      "date": "2026-12-17",
+      "high": 49,
+      "low": 27,
+      "icon": "partly_cloudy",
+      "sky": "Cool and Partly Cloudy"
+    },
+    {
+      "date": "2026-12-18",
+      "high": 46,
+      "low": 27,
+      "icon": "partly_cloudy",
+      "sky": "Cool and Partly Cloudy"
+    },
+    {
+      "date": "2026-12-19",
+      "high": 50,
+      "low": 35,
+      "icon": "sunny",
+      "sky": "Cool and Sunny"
+    },
+    {
+      "date": "2026-12-20",
+      "high": 57,
+      "low": 37,
+      "icon": "sunny",
+      "sky": "Cool and Sunny"
+    },
+    {
+      "date": "2026-12-21",
+      "high": 61,
+      "low": 49,
+      "icon": "partly_cloudy",
+      "sky": "Warmer with Partly Cloudy Skies"
+    },
+    {
+      "date": "2026-12-22",
+      "high": 63,
+      "low": 53,
+      "icon": "rain",
+      "sky": "A.M. Rain possible"
+    },
+    {
+      "date": "2026-12-23",
+      "high": 55,
+      "low": 29,
+      "icon": "thunderstorm",
+      "sky": "A.M. Scattered Showers P.M. T-Storms are Possible"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-17T14:00:00.000Z",
+      "temperature": 42,
+      "condition": "Partly Cloudy Skies",
+      "wind": "SW 10mph"
+    },
+    {
+      "time": "2026-12-17T15:00:00.000Z",
+      "temperature": 45,
+      "condition": "Partly Cloudy Skies",
+      "wind": "W 10mph"
+    },
+    {
+      "time": "2026-12-17T16:00:00.000Z",
+      "temperature": 47,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 15mph"
+    },
+    {
+      "time": "2026-12-17T17:00:00.000Z",
+      "temperature": 48,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 15mph"
+    },
+    {
+      "time": "2026-12-17T18:00:00.000Z",
+      "temperature": 48,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 15mph"
+    },
+    {
+      "time": "2026-12-17T19:00:00.000Z",
+      "temperature": 49,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 15mph"
+    },
+    {
+      "time": "2026-12-17T20:00:00.000Z",
+      "temperature": 49,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 10mph"
+    },
+    {
+      "time": "2026-12-17T21:00:00.000Z",
+      "temperature": 48,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 10mph"
+    },
+    {
+      "time": "2026-12-17T22:00:00.000Z",
+      "temperature": 47,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 10mph"
+    },
+    {
+      "time": "2026-12-17T23:00:00.000Z",
+      "temperature": 44,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-18T00:00:00.000Z",
+      "temperature": 42,
+      "condition": "Partly Cloudy Skies",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-18T01:00:00.000Z",
+      "temperature": 39,
+      "condition": "Partly Cloudy Skies",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T02:00:00.000Z",
+      "temperature": 36,
+      "condition": "Partly Cloudy Skies",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T03:00:00.000Z",
+      "temperature": 35,
+      "condition": "Clear Skies",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T04:00:00.000Z",
+      "temperature": 33,
+      "condition": "Clear Skies",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T05:00:00.000Z",
+      "temperature": 32,
+      "condition": "Clear Skies",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T06:00:00.000Z",
+      "temperature": 31,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T07:00:00.000Z",
+      "temperature": 30,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T08:00:00.000Z",
+      "temperature": 30,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T09:00:00.000Z",
+      "temperature": 29,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T10:00:00.000Z",
+      "temperature": 28,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T11:00:00.000Z",
+      "temperature": 28,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T12:00:00.000Z",
+      "temperature": 27,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T13:00:00.000Z",
+      "temperature": 27,
+      "condition": "Foggy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T14:00:00.000Z",
+      "temperature": 29,
+      "condition": "Foggy",
+      "wind": "NW 5mph"
+    }
+  ],
+  "notes": "Today will be breezy and on the cooler, but once this cold front moves out later tonight, our winds will die down to virtually nothing.\n\nFreezing temperatures return tonight with lows dipping into the 20s.\n\nTomorrow morning we have a chance for fog, the dewpoints are right at the low temperatures between midnight and 8am with low winds also expected fog is very likely.\n\nLooking ahead, we warm up through the weekend because of a High Pressure system that sets up right on top of us, bringing our temperatures into the unseasonably warm 60s for Monday and Tuesday.\n\nThere is a chance for thunderstorms on the 22nd; I am watching this closely, but as of right now the models are not agreeing on anything other than the chance of rain. Will be watching this closely as the shorter range models reach it.\n\nAnother Cold front moves through on Wednesday of next week that will drop our temperatures down into the 30s for Christmas! More rain is expected with this, but as of right now it appears to be out of here by Christmas Morning."
+}
