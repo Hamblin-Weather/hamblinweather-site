@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-18-3eadeb44",
+  "date": "2026-12-18",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-18T11:49:01.206Z",
+  "updatedAt": "2026-12-18T12:10:31.638Z",
+  "sunrise": "2026-12-18T12:59:24.144Z",
+  "sunset": "2026-12-18T22:44:30.460Z",
+  "daily": [
+    {
+      "date": "2026-12-18",
+      "high": 46,
+      "low": 26,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-19",
+      "high": 50,
+      "low": 34,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-20",
+      "high": 57,
+      "low": 37,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-21",
+      "high": 60,
+      "low": 48,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy, few breaks of sunny skies"
+    },
+    {
+      "date": "2026-12-22",
+      "high": 60,
+      "low": 57,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy, few breaks of sunny skies"
+    },
+    {
+      "date": "2026-12-23",
+      "high": 60,
+      "low": 27,
+      "icon": "rain",
+      "sky": "A.M. Rain possible"
+    },
+    {
+      "date": "2026-12-24",
+      "high": 38,
+      "low": 26,
+      "icon": "rain",
+      "sky": "Rain Showers Possible"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-18T14:00:00.000Z",
+      "temperature": 29,
+      "condition": "Fog in Northern Counties",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T15:00:00.000Z",
+      "temperature": 35,
+      "condition": "Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T16:00:00.000Z",
+      "temperature": 39,
+      "condition": "Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T17:00:00.000Z",
+      "temperature": 43,
+      "condition": "Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-18T18:00:00.000Z",
+      "temperature": 46,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-18T19:00:00.000Z",
+      "temperature": 46,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-18T20:00:00.000Z",
+      "temperature": 46,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-18T21:00:00.000Z",
+      "temperature": 46,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-18T22:00:00.000Z",
+      "temperature": 45,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-18T23:00:00.000Z",
+      "temperature": 41,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T00:00:00.000Z",
+      "temperature": 40,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T01:00:00.000Z",
+      "temperature": 38,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T02:00:00.000Z",
+      "temperature": 36,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T03:00:00.000Z",
+      "temperature": 35,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T04:00:00.000Z",
+      "temperature": 33,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T05:00:00.000Z",
+      "temperature": 32,
+      "condition": "Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T06:00:00.000Z",
+      "temperature": 31,
+      "condition": "Partly Cloudy",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T07:00:00.000Z",
+      "temperature": 30,
+      "condition": "Clear",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T08:00:00.000Z",
+      "temperature": 29,
+      "condition": "Clear",
+      "wind": "N 5mph"
+    },
+    {
+      "time": "2026-12-19T09:00:00.000Z",
+      "temperature": 28,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T10:00:00.000Z",
+      "temperature": 27,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T11:00:00.000Z",
+      "temperature": 27,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T12:00:00.000Z",
+      "temperature": 26,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T13:00:00.000Z",
+      "temperature": 26,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T14:00:00.000Z",
+      "temperature": 39,
+      "condition": "Clear",
+      "wind": "Calm"
+    }
+  ],
+  "notes": "Another cold day is ahead for West Tennessee, but sunny skies return for the day! winds will be calm for the whole day.\n\nTomorrow warms up a little, by Monday we will be back in the 60s.\n\nLooking ahead, we warm up through the weekend because of a High Pressure system that sets up right on top of us, bringing our temperatures into the unseasonably warm 60s for Monday and Tuesday.\n\nThere is a chance for thunderstorms on the 23rd; I am watching this closely; the models are still not agreeing on anything other than the chance of rain. Will be watching this closely as the shorter range models reach it.\n\nAnother Cold front moves through on Wednesday of next week that will drop our temperatures down into the 30s for Christmas! More rain is expected with this, but as of right now it appears to be out of here by Christmas Morning."
+}
