@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-19-2a8efd4c",
+  "date": "2026-12-19",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-19T11:13:29.424Z",
+  "updatedAt": "2026-12-19T11:47:22.218Z",
+  "sunrise": "2026-12-19T12:59:58.422Z",
+  "sunset": "2026-12-19T22:44:56.102Z",
+  "daily": [
+    {
+      "date": "2026-12-19",
+      "high": 50,
+      "low": 33,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-20",
+      "high": 58,
+      "low": 36,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-21",
+      "high": 62,
+      "low": 37,
+      "icon": "sunny",
+      "sky": "Sunny and clear skies"
+    },
+    {
+      "date": "2026-12-22",
+      "high": 61,
+      "low": 57,
+      "icon": "rain",
+      "sky": "Rainy Day Scattered Showers"
+    },
+    {
+      "date": "2026-12-23",
+      "high": 60,
+      "low": 26,
+      "icon": "rain",
+      "sky": "Rainy Day Scattered Showers"
+    },
+    {
+      "date": "2026-12-24",
+      "high": 38,
+      "low": 25,
+      "icon": "rain",
+      "sky": "A.M. Rain possible"
+    },
+    {
+      "date": "2026-12-25",
+      "high": 39,
+      "low": 28,
+      "icon": "sunny",
+      "sky": "Mostly Sunny"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-19T14:00:00.000Z",
+      "temperature": 29,
+      "condition": "Fog",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T15:00:00.000Z",
+      "temperature": 34,
+      "condition": "Fog",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T16:00:00.000Z",
+      "temperature": 40,
+      "condition": "Fog",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T17:00:00.000Z",
+      "temperature": 44,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T18:00:00.000Z",
+      "temperature": 47,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-19T19:00:00.000Z",
+      "temperature": 49,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-19T20:00:00.000Z",
+      "temperature": 50,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-19T21:00:00.000Z",
+      "temperature": 51,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-19T22:00:00.000Z",
+      "temperature": 49,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-19T23:00:00.000Z",
+      "temperature": 44,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T00:00:00.000Z",
+      "temperature": 40,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T01:00:00.000Z",
+      "temperature": 38,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T02:00:00.000Z",
+      "temperature": 36,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T03:00:00.000Z",
+      "temperature": 35,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T04:00:00.000Z",
+      "temperature": 34,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T05:00:00.000Z",
+      "temperature": 34,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T06:00:00.000Z",
+      "temperature": 34,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T07:00:00.000Z",
+      "temperature": 34,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T08:00:00.000Z",
+      "temperature": 34,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T09:00:00.000Z",
+      "temperature": 34,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T10:00:00.000Z",
+      "temperature": 33,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T11:00:00.000Z",
+      "temperature": 33,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T12:00:00.000Z",
+      "temperature": 33,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T13:00:00.000Z",
+      "temperature": 33,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-20T14:00:00.000Z",
+      "temperature": 38,
+      "condition": "Clear",
+      "wind": "S 5mph"
+    }
+  ],
+  "notes": "The next few days look fairly similar, with mainly dry weather and gradual warming into early next week. Highs should reach the 60s by Monday, with mild conditions continuing ahead of Wednesday’s cold front. Much colder air follows for Christmas Eve. The front’s timing will influence Wednesday’s high, so I would keep the exact daily temperatures flexible.\n\nI’ve seen posts about snow on Christmas Eve or Christmas Day, but current guidance does not support forecasting accumulating snow across the Hamblin Weather coverage area. Rain looks most likely Tuesday into Wednesday, potentially ending Wednesday night. The colder air appears to arrive as most of the moisture leaves. That makes snow unlikely, although it is too early to guarantee that no flakes will occur.\n\nGusty winds could be one of the system’s concerns as low pressure strengthens and moves toward the Midwest and Great Lakes. A tightening pressure gradient, meaning a larger pressure difference over a shorter distance, would help increase winds. Exact sustained speeds and gusts still need refinement. A few thunderstorms are also possible, and their potential intensity will depend partly on how much instability develops.\n\nA colder, drier stretch is favored after the front passes. Longer-range ensemble guidance also favors below-normal precipitation."
+}
