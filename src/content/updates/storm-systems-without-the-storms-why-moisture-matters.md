@@ -1,11 +1,15 @@
 ---
 title: "Storm Systems Without the Storms: Why Moisture Matters"
-description: "Several weather disturbances are expected to move through the Hamblin Weather coverage area over the next few days. However, despite all this activity in the upper atmosphere, much of the region should remain dry. Why is that?"
+description: "Several weather disturbances are expected to move through the
+  Hamblin Weather coverage area over the next few days. However, despite all
+  this activity in the upper atmosphere, much of the region should remain dry.
+  Why is that?"
 published: "2026-12-29"
 publishedTime: "06:33"
-category: "Station notes"
+category: "Blog post"
 editorFormat: "rich"
-thumbnail: "../../blog-media/e6d8861750f82545d8bdcd91d2b58f637a107f0e2f2e869ac6e2839374cfa998.jpg"
+thumbnail: "../../blog-media/e6d8861750f82545d8bdcd91d2b58f637a107f0e2f2e869ac6\
+  e2839374cfa998.jpg"
 thumbnailWidth: 1200
 thumbnailHeight: 630
 ---
