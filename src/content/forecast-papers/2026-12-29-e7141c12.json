@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-29-e7141c12",
+  "date": "2026-12-29",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-29T15:56:23.369Z",
+  "updatedAt": "2026-12-29T16:06:55.672Z",
+  "sunrise": "2026-12-29T13:04:10.888Z",
+  "sunset": "2026-12-29T22:50:43.494Z",
+  "daily": [
+    {
+      "date": "2026-12-29",
+      "high": 47,
+      "low": 26,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    },
+    {
+      "date": "2026-12-30",
+      "high": 48,
+      "low": 28,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    },
+    {
+      "date": "2026-12-31",
+      "high": 53,
+      "low": 42,
+      "icon": "sunny",
+      "sky": "Sunny"
+    },
+    {
+      "date": "2027-01-01",
+      "high": 56,
+      "low": 48,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    },
+    {
+      "date": "2027-01-02",
+      "high": 59,
+      "low": 47,
+      "icon": "rain",
+      "sky": "Scattered Showers"
+    },
+    {
+      "date": "2027-01-03",
+      "high": 60,
+      "low": 50,
+      "icon": "rain",
+      "sky": "Rain Showers"
+    },
+    {
+      "date": "2027-01-04",
+      "high": 59,
+      "low": 50,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-29T14:00:00.000Z",
+      "temperature": 35,
+      "condition": "Partly Cloudy",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-29T15:00:00.000Z",
+      "temperature": 37,
+      "condition": "Partly Cloudy",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-29T16:00:00.000Z",
+      "temperature": 41,
+      "condition": "Partly Cloudy",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-29T17:00:00.000Z",
+      "temperature": 43,
+      "condition": "Partly Cloudy",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-29T18:00:00.000Z",
+      "temperature": 44,
+      "condition": "Partly Cloudy",
+      "wind": "NW 10mph"
+    },
+    {
+      "time": "2026-12-29T19:00:00.000Z",
+      "temperature": 46,
+      "condition": "Partly Cloudy",
+      "wind": "NW 10mph"
+    },
+    {
+      "time": "2026-12-29T20:00:00.000Z",
+      "temperature": 46,
+      "condition": "Partly Cloudy",
+      "wind": "NW 10mph"
+    },
+    {
+      "time": "2026-12-29T21:00:00.000Z",
+      "temperature": 47,
+      "condition": "Partly Cloudy",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-29T22:00:00.000Z",
+      "temperature": 46,
+      "condition": "Partly Cloudy",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-29T23:00:00.000Z",
+      "temperature": 42,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T00:00:00.000Z",
+      "temperature": 40,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T01:00:00.000Z",
+      "temperature": 37,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T02:00:00.000Z",
+      "temperature": 36,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T03:00:00.000Z",
+      "temperature": 34,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T04:00:00.000Z",
+      "temperature": 32,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T05:00:00.000Z",
+      "temperature": 31,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T06:00:00.000Z",
+      "temperature": 30,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T07:00:00.000Z",
+      "temperature": 29,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T08:00:00.000Z",
+      "temperature": 29,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T09:00:00.000Z",
+      "temperature": 29,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T10:00:00.000Z",
+      "temperature": 29,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T11:00:00.000Z",
+      "temperature": 29,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T12:00:00.000Z",
+      "temperature": 28,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T13:00:00.000Z",
+      "temperature": 30,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T14:00:00.000Z",
+      "temperature": 36,
+      "condition": "Mostly Clear",
+      "wind": "Calm"
+    }
+  ],
+  "notes": "A gradual warming trend will continue across the Hamblin Weather coverage area over the next several days, with the most noticeable warming arriving late in the week. Cool afternoons and chilly mornings will hold through midweek before highs climb into the upper 50s to lower 60s heading into the new year. Sunshine will mix with passing clouds as several weak disturbances move through. Moisture remains limited, keeping most locations dry despite those disturbances. Patchy morning fog is also possible through Wednesday, with isolated freezing fog where temperatures drop below freezing.\n\nBy Friday, increasing moisture could support a few light showers, although rainfall amounts look minimal. A more organized system will approach over the weekend as a larger disturbance and an associated cold front move toward the region. The better opportunity for widespread rain currently favors late Sunday into Monday, rather than a washout throughout the entire weekend. The exact arrival time and rainfall amounts still need refinement as the system gets closer.\n\nAt this point, there is no clearly established severe weather threat with the weekend system. However, that should not be treated as a guarantee that severe weather cannot occur. I will continue monitoring the available moisture, instability, and wind patterns as confidence in the forecast improves.\n\nBeyond that, another potential system around Wednesday, January 6, is on my watch list. Confidence is lower at that range, and its timing and strength could change considerably. It is too early to make a firm assessment of its severe weather potential, but I will keep an eye on how it develops and provide more specific details as the forecast becomes clearer."
+}
