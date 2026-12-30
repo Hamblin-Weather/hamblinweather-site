@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-30-510b1d2e",
+  "date": "2026-12-30",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-30T12:01:41.667Z",
+  "updatedAt": "2026-12-30T12:27:13.918Z",
+  "sunrise": "2026-12-30T13:04:26.438Z",
+  "sunset": "2026-12-30T22:51:26.489Z",
+  "daily": [
+    {
+      "date": "2026-12-30",
+      "high": 49,
+      "low": 27,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    },
+    {
+      "date": "2026-12-31",
+      "high": 53,
+      "low": 40,
+      "icon": "sunny",
+      "sky": "Sunny "
+    },
+    {
+      "date": "2027-01-01",
+      "high": 59,
+      "low": 53,
+      "icon": "rain",
+      "sky": "P.M. Scattered Showers"
+    },
+    {
+      "date": "2027-01-02",
+      "high": 63,
+      "low": 51,
+      "icon": "cloudy",
+      "sky": "Cloudy"
+    },
+    {
+      "date": "2027-01-03",
+      "high": 64,
+      "low": 54,
+      "icon": "rain",
+      "sky": "Scattered Showers"
+    },
+    {
+      "date": "2027-01-04",
+      "high": 62,
+      "low": 51,
+      "icon": "thunderstorm",
+      "sky": "Showers/T-Storms"
+    },
+    {
+      "date": "2027-01-05",
+      "high": 63,
+      "low": 48,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-30T14:00:00.000Z",
+      "temperature": 30,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T15:00:00.000Z",
+      "temperature": 36,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T16:00:00.000Z",
+      "temperature": 40,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T17:00:00.000Z",
+      "temperature": 44,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T18:00:00.000Z",
+      "temperature": 46,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T19:00:00.000Z",
+      "temperature": 48,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T20:00:00.000Z",
+      "temperature": 49,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T21:00:00.000Z",
+      "temperature": 49,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T22:00:00.000Z",
+      "temperature": 47,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-30T23:00:00.000Z",
+      "temperature": 43,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T00:00:00.000Z",
+      "temperature": 39,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T01:00:00.000Z",
+      "temperature": 37,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T02:00:00.000Z",
+      "temperature": 34,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T03:00:00.000Z",
+      "temperature": 32,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T04:00:00.000Z",
+      "temperature": 31,
+      "condition": "Partly Cloudy",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T05:00:00.000Z",
+      "temperature": 30,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T06:00:00.000Z",
+      "temperature": 29,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T07:00:00.000Z",
+      "temperature": 29,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T08:00:00.000Z",
+      "temperature": 29,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T09:00:00.000Z",
+      "temperature": 28,
+      "condition": "Clear",
+      "wind": "Calm"
+    },
+    {
+      "time": "2026-12-31T10:00:00.000Z",
+      "temperature": 28,
+      "condition": "Clear",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-31T11:00:00.000Z",
+      "temperature": 27,
+      "condition": "Clear",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-31T12:00:00.000Z",
+      "temperature": 27,
+      "condition": "Clear",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-31T13:00:00.000Z",
+      "temperature": 28,
+      "condition": "Clear",
+      "wind": "NW 5mph"
+    },
+    {
+      "time": "2026-12-31T14:00:00.000Z",
+      "temperature": 31,
+      "condition": "Clear",
+      "wind": "NW 5mph"
+    }
+  ],
+  "notes": "A milder pattern is taking shape across the Hamblin Weather coverage area as we close out December, but today will still feel seasonably cool. Sunshine will mix with clouds, with afternoon temperatures generally reaching the upper 40s to lower 50s. Winds remain light, and dry weather should hold through the day. Tonight brings another cold stretch, with temperatures falling into the mid 20s to lower 30s.\n\nThe warming becomes more noticeable Thursday and continues into the weekend.Thursday offers sunshine before clouds increase Thursday night. A few showers could develop Friday afternoon and evening, although significant rainfall is not expected. Overnight temperatures also climb, making the start of January feel considerably milder than these final December mornings.\n\nThe more substantial change arrives Sunday into Monday as a stronger system moves out of the Rockies and tracks toward the Midwest. Confidence is improving in that general track, with widespread rainfall expected as the system approaches. Saturday currently looks like a better opportunity for outdoor activities, while rain becomes a greater concern later Sunday and Sunday night.\n\nWind is another developing concern with this system. A tightening pressure gradient, meaning a larger change in air pressure over a relatively short distance, could produce gusty winds even outside any thunderstorms. If current trends continue, a wind advisory may become necessary. The strength and timing of those winds still need refinement, but this is an aspect of the forecast I will be watching closely.\n\nThe broader pattern could remain unsettled into the middle of next week. For now, confidence is higher in the Sunday into Monday rain and wind potential than in the timing of any additional system. I will continue monitoring the severe weather potential as the details become clearer."
+}
