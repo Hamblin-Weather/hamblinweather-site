@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-31-2f3f332d",
+  "date": "2026-12-31",
+  "area": "West Tennessee",
+  "countySlug": "madison",
+  "openedAt": "2026-12-31T11:59:16.868Z",
+  "updatedAt": "2026-12-31T12:26:31.122Z",
+  "sunrise": "2026-12-31T13:04:40.127Z",
+  "sunset": "2026-12-31T22:52:10.815Z",
+  "daily": [
+    {
+      "date": "2026-12-31",
+      "high": 55,
+      "low": 38,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    },
+    {
+      "date": "2027-01-01",
+      "high": 55,
+      "low": 53,
+      "icon": "rain",
+      "sky": "Scattered Showers Light"
+    },
+    {
+      "date": "2027-01-02",
+      "high": 62,
+      "low": 52,
+      "icon": "rain",
+      "sky": "Scattered Showers Light"
+    },
+    {
+      "date": "2027-01-03",
+      "high": 65,
+      "low": 52,
+      "icon": "rain",
+      "sky": "Scattered Showers Light"
+    },
+    {
+      "date": "2027-01-04",
+      "high": 59,
+      "low": 51,
+      "icon": "rain",
+      "sky": "Slightly Heavier Showers Possible"
+    },
+    {
+      "date": "2027-01-05",
+      "high": 61,
+      "low": 46,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    },
+    {
+      "date": "2027-01-06",
+      "high": 57,
+      "low": 40,
+      "icon": "partly_cloudy",
+      "sky": "Partly Cloudy"
+    }
+  ],
+  "hourly": [
+    {
+      "time": "2026-12-31T14:00:00.000Z",
+      "temperature": 30,
+      "condition": "Foggy",
+      "wind": "SE 5mph"
+    },
+    {
+      "time": "2026-12-31T15:00:00.000Z",
+      "temperature": 35,
+      "condition": "Foggy",
+      "wind": "SE 5mph"
+    },
+    {
+      "time": "2026-12-31T16:00:00.000Z",
+      "temperature": 40,
+      "condition": "Sunny",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T17:00:00.000Z",
+      "temperature": 46,
+      "condition": "Sunny",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T18:00:00.000Z",
+      "temperature": 49,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T19:00:00.000Z",
+      "temperature": 51,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T20:00:00.000Z",
+      "temperature": 53,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T21:00:00.000Z",
+      "temperature": 53,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T22:00:00.000Z",
+      "temperature": 50,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2026-12-31T23:00:00.000Z",
+      "temperature": 45,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T00:00:00.000Z",
+      "temperature": 43,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T01:00:00.000Z",
+      "temperature": 40,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T02:00:00.000Z",
+      "temperature": 40,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T03:00:00.000Z",
+      "temperature": 39,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T04:00:00.000Z",
+      "temperature": 39,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T05:00:00.000Z",
+      "temperature": 38,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T06:00:00.000Z",
+      "temperature": 38,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T07:00:00.000Z",
+      "temperature": 38,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T08:00:00.000Z",
+      "temperature": 38,
+      "condition": "Partly Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T09:00:00.000Z",
+      "temperature": 38,
+      "condition": "Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T10:00:00.000Z",
+      "temperature": 38,
+      "condition": "Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T11:00:00.000Z",
+      "temperature": 38,
+      "condition": "Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T12:00:00.000Z",
+      "temperature": 39,
+      "condition": "Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T13:00:00.000Z",
+      "temperature": 39,
+      "condition": "Cloudy",
+      "wind": "S 5mph"
+    },
+    {
+      "time": "2027-01-01T14:00:00.000Z",
+      "temperature": 40,
+      "condition": "Cloudy",
+      "wind": "S 5mph"
+    }
+  ],
+  "notes": "The final day of 2026 brings a quiet stretch of weather across the Hamblin Weather coverage area before a wetter pattern develops heading into the new year. After a cold start and any patchy morning fog, sunshine will help afternoon temperatures recover into the lower to mid 50s. Southerly winds will support that warming, making the afternoon more comfortable for anyone heading outside. Dry conditions should hold for New Year’s Eve festivities.\n\nClouds increase tonight, and temperatures will stay higher than they did this morning. Around Jackson, the overnight low is expected to settle near 36°. New Year’s Day brings more cloud cover and a small chance of afternoon showers, followed by a better chance of light rain Friday night into early Saturday. Despite that increase in rain chances, amounts initially look light, with less than a tenth of an inch forecast around Jackson Friday night.\n\nThe warming trend continues Saturday, with highs reaching the lower to middle 60s. A few leftover showers are possible early, but the more substantial round of rain remains focused on late Sunday into Monday. The latest guidance has slowed its arrival, favoring late Sunday evening as a cold front approaches. Widespread showers and a few thunderstorms could continue overnight into Monday, with roughly a 50 percent chance of at least an inch of rain across the broader forecast area.\n\nWinds will also increase ahead of the front. Around Jackson, gusts could reach 25 mph Sunday and 30 mph Sunday night. Rain and gusty winds are the clearest concerns at this stage. I will continue watching whether conditions become more favorable for stronger thunderstorms as the system gets closer.\n\nThe pattern remains unsettled beyond Monday, with additional disturbances keeping occasional rain chances in the forecast through midweek. Wednesday remains worth watching, but confidence is higher in the late Sunday-to-Monday system than in the timing or strength of anything that follows."
+}
